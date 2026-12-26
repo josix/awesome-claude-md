@@ -913,6 +913,7 @@ Documentation focused on project state, blocking issues, and transition planning
 | [toldya](https://github.com/singhlabsdev/toldya) | Find the corrections you keep repeating in local Claude Code history and add them to CLAUDE.md after per-rule approval; later runs count each rule before vs since | MIT |
 | [NotFair](https://notfair.co) | Google Ads MCP server for AI agents. Diagnose campaigns, recommend optimizations, execute approved changes via the Google Ads API. | MIT |
 | [check-docs](https://github.com/ipaulsmith/check-docs) | Pre-commit check that stops a commit when CLAUDE.md or AGENTS.md names a path that no longer exists or a name listed as deleted | MIT |
+| [one-line-in-claude-md](https://github.com/darian70/one-line-in-claude-md) | Tests whether a line in CLAUDE.md or AGENTS.md changes the code an agent writes, by running its answers with and without the line. Ships one tested line, on cached data and access control, with all 240 replies | MIT |
 
 ## Quality Standards
 
