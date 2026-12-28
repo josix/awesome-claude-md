@@ -908,6 +908,7 @@ Documentation focused on project state, blocking issues, and transition planning
 
 | Tool | Description | License |
 |------|-------------|---------|
+| [Alook Agent Rules Converter & CLAUDE.md Linter](https://alook.ai/tools/agent-rules-converter) | Free, zero-login browser-local converter and linter for CLAUDE.md, AGENTS.md, and .cursorrules with no data upload | Apache-2.0 |
 | [claude-brain](https://github.com/toroleapinc/claude-brain) | Sync CLAUDE.md and Claude Code configuration across machines via git hooks | MIT |
 | [sourcebook](https://github.com/maroondlabs/sourcebook) | Generate CLAUDE.md from codebase conventions, constraints, and git forensics | BSL-1.1 |
 | [toldya](https://github.com/singhlabsdev/toldya) | Find the corrections you keep repeating in local Claude Code history and add them to CLAUDE.md after per-rule approval; later runs count each rule before vs since | MIT |
